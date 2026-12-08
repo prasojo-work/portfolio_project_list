@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prasojo Jiwandono — Web &amp; Data</title>
-  <meta name="description" content="Portofolio Prasojo Jiwandono. Tiga project yang sudah live: dasbor data pendidikan dengan Streamlit &amp; Plotly, toko furniture dengan Next.js, dan asisten customer care berbasis RAG.">
+  <meta name="description" content="Portofolio Prasojo Jiwandono. Empat project yang sudah live: dasbor data pendidikan dengan Streamlit &amp; Plotly, toko furniture dengan Next.js, asisten customer care berbasis RAG, dan analisis kualitas udara dengan Python.">
   <meta name="author" content="Prasojo Jiwandono">
   <meta name="theme-color" content="#0a0a0b">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Prasojo Jiwandono — Web &amp; Data">
-  <meta property="og:description" content="Tiga project web yang sudah selesai dan bisa dicoba: dasbor pendidikan, toko furniture, dan asisten customer care berbasis RAG.">
+  <meta property="og:description" content="Empat project web yang sudah selesai dan bisa dicoba: dasbor pendidikan, toko furniture, asisten customer care berbasis RAG, dan analisis kualitas udara.">
   <meta property="og:image" content="assets/img/eduscope.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -186,6 +186,54 @@
             </a>
           </div>
         </article>
+
+        <!-- PROJECT 04 -->
+        <article class="project reveal">
+          <a class="project__media" href="https://prasojo-work.github.io/data_processing_kualitas_udara/01_audit_eda.html" target="_blank" rel="noopener noreferrer" aria-label="Buka audit dan eksplorasi data kualitas udara di tab baru">
+            <picture>
+              <source srcset="assets/img/kualitas-udara-720.jpg 720w, assets/img/kualitas-udara.jpg 1440w" sizes="(min-width: 840px) 50vw, 100vw">
+              <img src="assets/img/kualitas-udara.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Halaman notebook audit data kualitas udara dengan judul, ringkasan, dan sel kode Python.">
+            </picture>
+            <span class="project__open">
+              Buka live site
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+
+          <div class="project__body">
+            <p class="project__meta">
+              <span class="project__index">04</span>
+              <span>Data Science</span>
+              <span class="project__live"><span class="dot" aria-hidden="true"></span>Live</span>
+            </p>
+            <h3 class="project__title">
+              <a href="https://prasojo-work.github.io/data_processing_kualitas_udara/01_audit_eda.html" target="_blank" rel="noopener noreferrer">Kualitas Udara Indonesia</a>
+            </h3>
+            <p class="project__desc">
+              Panel PM2.5 per jam untuk tujuh kota Indonesia dari reanalisis
+              CAMS, 255.864 baris. Dimulai dari audit kelengkapan dan pola waktu,
+              lalu pemodelan: baseline naif, model global versus per kota, dan
+              interval prediksi conformal untuk menandai jam berbahaya.
+            </p>
+            <ul class="tags" aria-label="Teknologi yang digunakan">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>Plotly</li>
+              <li>Jupyter</li>
+              <li>Conformal</li>
+            </ul>
+            <div class="project__links">
+              <a class="project__link" href="https://prasojo-work.github.io/data_processing_kualitas_udara/01_audit_eda.html" target="_blank" rel="noopener noreferrer">
+                Audit &amp; EDA
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="project__link" href="https://prasojo-work.github.io/data_processing_kualitas_udara/02_hasil_model.html" target="_blank" rel="noopener noreferrer">
+                Hasil model
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
       </div>
 
       <div class="collab reveal">
@@ -221,7 +269,7 @@
     "email": "mailto:jiwandonoprasojo@gmail.com",
     "url": "https://github.com/prasojo-work",
     "address": { "@type": "PostalAddress", "addressCountry": "ID" },
-    "knowsAbout": ["Python", "Streamlit", "Plotly", "Pandas", "Next.js", "React", "TypeScript", "FastAPI", "Supabase", "RAG", "HTMX"]
+    "knowsAbout": ["Python", "Streamlit", "Plotly", "Pandas", "Next.js", "React", "TypeScript", "FastAPI", "Supabase", "RAG", "HTMX", "Jupyter", "Conformal Prediction"]
   }
   </script>
 </body>
